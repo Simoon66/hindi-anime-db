@@ -1,0 +1,63 @@
+{
+  "title": "Boku no Hero Academia Movie (Provisional Title)",
+  "synopsis": "A new movie for Boku no Hero Academia. \n\n Kouhei Horikoshi: \"The exact moment when One For All—its last remaining embers—completely faded from within Deku. I hope we can show that to you.\"\n\n\n(Source: TOHO animation, edited)\n\nNote: Title and relations are provisional and subject to change.",
+  "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221311-vY4rvkd7FxSO.jpg",
+  "synonym": "",
+  "native": "",
+  "aired": "",
+  "premiered": "",
+  "duration": "",
+  "episodesCount": "1",
+  "genres": [
+    "Action",
+    "Drama",
+    "Fantasy"
+  ],
+  "rating": "",
+  "type": "Movie",
+  "status": "Upcoming",
+  "country": "JP",
+  "studios": [
+    "bones film"
+  ],
+  "producers": [],
+  "seasons": [
+    {
+      "title": "[Movie] Boku no Hero Academia Movie (Provisional Title)",
+      "link": "/0000/00/221311.html",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221311-vY4rvkd7FxSO.jpg"
+    }
+  ],
+  "episodes": [
+    {
+      "title": "Episode 1",
+      "episode": "1",
+      "files": [
+        {
+          "name": "HD-1",
+          "url": "https://megaplay.buzz/stream/ani/221311/1/sub",
+          "type": "sub"
+        },
+        {
+          "name": "HD-1",
+          "url": "https://megaplay.buzz/stream/ani/221311/1/dub",
+          "type": "dub"
+        },
+        {
+          "name": "HD-2",
+          "url": "https://megaplay.buzz/stream/mal/65786/1/sub",
+          "type": "sub"
+        },
+        {
+          "name": "HD-2",
+          "url": "https://megaplay.buzz/stream/mal/65786/1/dub",
+          "type": "dub"
+        }
+      ]
+    }
+  ],
+  "streamingId": "221311",
+  "releaseDate": "-01-01",
+  "malId": "",
+  "hostUrl": "https://megaplay.buzz/stream/ani"
+}
