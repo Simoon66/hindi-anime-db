@@ -1,0 +1,70 @@
+{
+  "title": "SPY×FAMILY THE MOVIE 2",
+  "synopsis": "The second SPY×FAMILY theatrical film.\n\nNote: Title and relations are provisional and subject to change.",
+  "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221348-YRNXw64pcL4o.jpg",
+  "synonym": "",
+  "native": "",
+  "aired": "",
+  "premiered": "",
+  "duration": "",
+  "episodesCount": "1",
+  "genres": [
+    "Action",
+    "Comedy",
+    "Slice of Life",
+    "Supernatural"
+  ],
+  "rating": "",
+  "type": "Movie",
+  "status": "Upcoming",
+  "country": "JP",
+  "studios": [
+    "CloverWorks",
+    "WIT STUDIO"
+  ],
+  "producers": [],
+  "seasons": [
+    {
+      "title": "[Movie] SPY×FAMILY THE MOVIE 2",
+      "link": "/2027/00/221348.html",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221348-YRNXw64pcL4o.jpg"
+    },
+    {
+      "title": "[TV Series] SPY x FAMILY Season 4",
+      "link": "/2027/10/219714.html",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219714-1qmlRk0eU1tb.jpg"
+    }
+  ],
+  "episodes": [
+    {
+      "title": "Episode 1",
+      "episode": "1",
+      "files": [
+        {
+          "name": "HD-1",
+          "url": "https://megaplay.buzz/stream/ani/221348/1/sub",
+          "type": "sub"
+        },
+        {
+          "name": "HD-1",
+          "url": "https://megaplay.buzz/stream/ani/221348/1/dub",
+          "type": "dub"
+        },
+        {
+          "name": "HD-2",
+          "url": "https://megaplay.buzz/stream/mal/65351/1/sub",
+          "type": "sub"
+        },
+        {
+          "name": "HD-2",
+          "url": "https://megaplay.buzz/stream/mal/65351/1/dub",
+          "type": "dub"
+        }
+      ]
+    }
+  ],
+  "streamingId": "221348",
+  "releaseDate": "2027-01-01",
+  "malId": "",
+  "hostUrl": "https://megaplay.buzz/stream/ani"
+}

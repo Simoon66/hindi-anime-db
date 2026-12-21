@@ -1,0 +1,68 @@
+{
+  "title": "Dandadan Movie",
+  "synopsis": "A standalone movie for Dandadan, adapting the \"Zuma\" Arc.\n\\n\\n\nNote: Title is provisional and subject to change.",
+  "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221347-wNJe2uFxCCoq.jpg",
+  "synonym": "",
+  "native": "",
+  "aired": "",
+  "premiered": "",
+  "duration": "",
+  "episodesCount": "1",
+  "genres": [
+    "Adventure",
+    "Sci-Fi",
+    "Supernatural"
+  ],
+  "rating": "",
+  "type": "Movie",
+  "status": "Upcoming",
+  "country": "JP",
+  "studios": [
+    "Science SARU"
+  ],
+  "producers": [],
+  "seasons": [
+    {
+      "title": "[Movie] Dandadan Movie",
+      "link": "/2028/00/221347.html",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221347-wNJe2uFxCCoq.jpg"
+    },
+    {
+      "title": "[TV Series] DAN DA DAN Season 3",
+      "link": "/2027/07/198966.html",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198966-dcwU6MBGgbwH.png"
+    }
+  ],
+  "episodes": [
+    {
+      "title": "Episode 1",
+      "episode": "1",
+      "files": [
+        {
+          "name": "HD-1",
+          "url": "https://megaplay.buzz/stream/ani/221347/1/sub",
+          "type": "sub"
+        },
+        {
+          "name": "HD-1",
+          "url": "https://megaplay.buzz/stream/ani/221347/1/dub",
+          "type": "dub"
+        },
+        {
+          "name": "HD-2",
+          "url": "https://megaplay.buzz/stream/mal/65794/1/sub",
+          "type": "sub"
+        },
+        {
+          "name": "HD-2",
+          "url": "https://megaplay.buzz/stream/mal/65794/1/dub",
+          "type": "dub"
+        }
+      ]
+    }
+  ],
+  "streamingId": "221347",
+  "releaseDate": "2028-01-01",
+  "malId": "",
+  "hostUrl": "https://megaplay.buzz/stream/ani"
+}
