@@ -15,7 +15,7 @@
   ],
   "rating": "",
   "type": "TV Series",
-  "status": "Ongoing",
+  "status": "Completed",
   "country": "JP",
   "studios": [
     "Arvo Animation"
@@ -31,6 +31,11 @@
       "title": "[TV Series] A Returner's Magic Should Be Special",
       "link": "/2023/10/163142.html",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx163142-RjFeJrTnDA2B.png"
+    },
+    {
+      "title": "[TV Series] Kikansha no Mahou wa Tokubetsu desu 3rd Season",
+      "link": "/0000/00/221500.html",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221500-P4FOSCsBPmgi.jpg"
     }
   ],
   "episodes": [
