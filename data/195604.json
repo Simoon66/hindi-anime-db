@@ -14,7 +14,7 @@
   ],
   "rating": "",
   "type": "TV Series",
-  "status": "Ongoing",
+  "status": "Completed",
   "country": "JP",
   "studios": [
     "Studio Pierrot"
@@ -30,6 +30,11 @@
       "title": "[TV Series] Black Clover",
       "link": "/2017/10/97940.html",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png"
+    },
+    {
+      "title": "[TV Series] Black Clover Final Season",
+      "link": "/0000/00/221654.html",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221654-VxeOWEgOcIkU.jpg"
     }
   ],
   "episodes": [
