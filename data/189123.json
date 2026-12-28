@@ -15,7 +15,7 @@
   ],
   "rating": "",
   "type": "TV Series",
-  "status": "Ongoing",
+  "status": "Completed",
   "country": "JP",
   "studios": [
     "Electric Circus"
@@ -31,6 +31,11 @@
       "title": "[ONA] Blue Box",
       "link": "/2024/10/170942.html",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx170942-KKcLfQzV57nG.jpg"
+    },
+    {
+      "title": "[TV Series] Ao no Hako Season 3",
+      "link": "/0000/00/221678.html",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221678-E2yk4agloJud.jpg"
     }
   ],
   "episodes": [
