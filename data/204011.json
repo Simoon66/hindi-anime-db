@@ -15,7 +15,7 @@
   ],
   "rating": "",
   "type": "TV Series",
-  "status": "Ongoing",
+  "status": "Completed",
   "country": "JP",
   "studios": [
     "Satelight"
@@ -26,6 +26,11 @@
       "title": "[TV Series] PSYREN",
       "link": "/2026/10/204011.html",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204011-j45RZoqYbdZK.jpg"
+    },
+    {
+      "title": "[TV Series] PSYЯEN: Kagetora Dakkan-hen",
+      "link": "/2027/03/221732.html",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221732-FHIZ7WIQZ2Su.jpg"
     }
   ],
   "episodes": [
